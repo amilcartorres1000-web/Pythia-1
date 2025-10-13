@@ -1,7 +1,7 @@
-
-## Pythia + Python project
 ![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white)
 ![PYTHIA8](https://img.shields.io/badge/PYTHIA8-Physics%20Simulation-orange)
+
+## Pythia + Python project
 Particle collision simulation with AI analysis
 
 # What is Pythia?
@@ -12,7 +12,7 @@ Allows to simulate proton-proton collisions, particle decays, and physics proces
 
 # Objective: Create a simulation where the desired particles and background are filtered
 1. Particle collision simulation in pythia
-Collision between two proton/ proton [ p -> p ] leaving the Higgs decay at [ u+ -> u- ] 
+**Higgs boson decay events (H → μ⁺μ⁻)** from **background Drell–Yan processes (Z/γ* → μ⁺μ⁻)**.
 - no background
 - With background
 2. take the data to CSV
